@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Storytoise",
+    "slug": "storytoise-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/tortoise-icon.jpeg",
+    "scheme": "storytoiseapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.storytoiseapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFA85C",
+        "foregroundImage": "./assets/images/tortoise-icon.jpeg",
+        "backgroundImage": "./assets/images/tortoise-icon.jpeg",
+        "monochromeImage": "./assets/images/tortoise-icon.jpeg"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.storytoiseapp"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/tortoise-icon.jpeg"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Forgotten Silk Road - Part 1",
+      "cover": "🐫",
+      "coverImage": "https://raw.githubusercontent.com/Naidu942/storytoise/main/The%20Forgotten%20Silk%20Road%20-%20The%20Part%201%20_compressed_page-0001.jpg",
+      "pdfPath": "https://raw.githubusercontent.com/Naidu942/storytoise/main/The%20Forgotten%20Silk%20Road%20-%20The%20Part%201%20_compressed.pdf",
+      "ageGroup": "3-5 years",
+      "description": "Join an adventure through the ancient Silk Road filled with mystery and wonder.",
+      "color": "#D4A574"
+    },
+    {
+      "id": "2",
+      "title": "The Runaway Dosa",
+      "cover": "🐫",
+      "coverImage": "https://raw.githubusercontent.com/Naidu942/storytoise/main/The%20Runaway%20Dosa_page-0001.jpg",
+      "pdfPath": "https://raw.githubusercontent.com/Naidu942/storytoise/main/The%20Runaway%20Dosa.pdf",
+      "ageGroup": "3-5 years",
+      "description": "Join an adventure through the ancient Silk Road filled with mystery and wonder.",
+      "color": "#D4A574"
+    }
+  ]
+}

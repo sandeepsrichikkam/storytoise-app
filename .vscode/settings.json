@@ -1,0 +1,8 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit",
+    "source.sortMembers": "explicit"
+  },
+  "cmake.sourceDirectory": "/Users/srisandeepchikkam/Downloads/storytoise-app-test-main/node_modules/expo-modules-core/android"
+}
